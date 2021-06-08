@@ -2,3 +2,9 @@
 
 ## Brainstorming session:
  * Problems and impact
+
+
+
+
+
+
