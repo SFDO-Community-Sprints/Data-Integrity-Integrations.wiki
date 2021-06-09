@@ -1,7 +1,6 @@
 # Notes for Day 1:
 
 ## Brainstorming session:
- * Problems and impact
 
 First Day Group Brainstorm:
 
