@@ -7,6 +7,7 @@ Address Issues
 * Oddities with Bulk verification entries resulting in duplicate addresses
 * Clean-up of existing address data for entry into Google MAPS
 * Google MAPS acts as a validation for new addresses - and existing which required a bulk load of existing addresses
+* There appear to be multiple Google address validation apps under Settings and Google MAPS is not the Google app lists, hence different APIs
 
 Commonalities
 * Standardized addresses
@@ -29,6 +30,10 @@ Solutions - Standardized Addresses:
 
 Google doesn’t does bulk load - not an option.  Smarty Sheets does.  
 
+Simple solution for apps that link to Salesforce but are unable to perform mass uploads: have NPSP place a note under Settings that mass loads are only available under Smarty Streets and unavailable under Google MAPS or Cicero.
+
+https://www.smartystreets.com/articles/address-apis
+
 Key Questions for standardizations:
 * How you use addresses
 * Needs for addresses such as voting district
@@ -36,10 +41,8 @@ Key Questions for standardizations:
 * Source of data
 * Who manages data
 
-Simple solution for apps that link to Salesforce but are unable to perform mass uploads: have NPSP place a note under Settings that mass loads are only available under Smarty Streets and unavailable under Google MAPS or Cicero-
 
 
 
 
-https://www.smartystreets.com/articles/address-apis
 
