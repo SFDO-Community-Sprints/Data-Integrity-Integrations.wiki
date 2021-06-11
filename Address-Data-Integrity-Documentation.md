@@ -111,6 +111,57 @@ It does not automatically verify your existing addresses in Salesforce. However,
 Google Geocoding API - ?
 SmartySheets API - Yes. It has an option that allows bulk verification of existing data/Address entries.
 
+### General
+
+TIP: Run Address exception reports using address verified/not verified/not zip code etc. fields on address report.  Include in data hygiene plan
+
+Gotchas:
+If you have a comma within Street Address - this causes Google Geocoding API to drop data to the right of the comma (123 Main Street, Suite 100 will be replaced with 123 Main Street). No error to let you know this!
+
+### Address Formatting - United States Postal Service
+
+Now that you’ve validated the complete address information, format the addresses to be consistent with standardized format rules used by the United States Postal Service.
+
+Domestic:
+USPS formatting rules are the convention for all direct mail handled by the US Postal Service.  Extra charges may be assessed by printers to change addresses into the standard USPS format.
+
+Complete information: https://pe.usps.com/text/pub28/welcome.htm
+
+Sample guide:
+                  	
+* Apartment -                                  	222 Sutter St Apt 4
+* Avenue -                                      	1227 23'd Ave
+* Boulevard -                                 	55 Geary Blvd Ste 506
+* Box -                                           	PO Box 23456
+* Building -                                      	The Russ Bldg Ste 405
+* Court -                                        	45 Queen Ct
+* Center -                                        	56 Knollwood Ctr
+* Circle -                                         	5 Sunset Cir
+* Department -                               	555 Market St Dept 405
+* Drive -                                          	55 Rodeo Dr
+* Floor -                                          	4 Embarcadero Ctr 18th Fl
+* Lane -                                          	27 Lois Ln
+* Suite -                                           	505 Market St Ste 202
+* Room -                                         	55 Federal Way Rm 7
+* Parkway -                                    	46 Rabbit Run Pkwy
+* Place -                                          	78 Peyton Pl
+* Plaza -                                         	42 Hemmingway Plz
+* PO Box -                                      	PO Box 789
+* Road -                                          	26 Bronxville Rd
+* Route -                                         	67 Lindley Ln Rte 66
+* Square -                                       	23 Berkeley Sq
+* Street -                                         	45 Scott St Apt 56
+* Terrace -                                      	57 Scenic Ter
+* Unit -                                             	123 Spruce St Unit 3
+* Way -                                             	74 Wrong Way
+ 
+Other examples of USPS preferred or acceptable
+* County Road N E                                                                	(USPS preferred)
+* County Road N East                                                                	(USPS acceptable)
+ 
+
+International formats:
+
 
  
 
