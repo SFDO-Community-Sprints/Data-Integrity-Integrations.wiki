@@ -87,16 +87,12 @@ SmartyStreets API
 * Note: The NPSP integration with SmartySheets Address Verification API only verifies U.S.-based addresses.
 * Note: Click the Verify All Addresses button to mass verify addresses that already exist in your organization. Remember, Salesforce only verifies those addresses you enter after you've set up your address verification service. This option is available with the SmartyStreets API only.
 
-
-
+SmartyStreets:
 This is a helpful link for the team with more info on different types of address APIs - but probably not good for this document -- just general info https://www.smartystreets.com/articles/address-apis
 
  
- 
+Comparison of the three NPSP Address verification products abilities -  _(probably want to put this into a table of some sort)_:
 
-
-
-Comparison of the three NPSP Address verification products abilities -  (probably want to put this into a table of some sort):
 Can it do non-US address verification?
 Cicero API - ?
 Google Geocoding API - Yes. It can verify non-US Addresses.
