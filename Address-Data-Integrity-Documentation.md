@@ -63,3 +63,58 @@ It checks if the Country, State, Street, City and Zip code is blank. If it is bl
           No punctuation.
          One space between city and state.
          Two spaces between state and Zip code.
+
+NPSP Documentation link on Address Management in general:  https://powerofus.force.com/s/article/NPSP-Address-Management-Overview
+
+### NPSP Address Verification Options within NPSP
+
+ The NPSP documentation link: https://powerofus.force.com/s/article/NPSP-Configure-Addresses
+
+TIP/Note: NPSP Address Verification skips any Address record that has the Verified checkbox checked (Need to confirm if this means the Address object record - I think the NPSP Address Verifications are done against the Address object which then in turn updates the Account and/or Contact records.).  
+ 
+Cicero API:
+* Cicero’s documentation about NPSP integration:  https://www.cicerodata.com/npsp/
+* The Cicero integration for the NPSP is a native application that was built by the developers at Salesforce. If you have additional questions about Salesforce functionality and how it works, check out the Salesforce Power of Us Hub.
+* The Cicero Address Verification API requires you to enter an API Key. This should be available to you in your Cicero account. Visit the Azavea blog for more information.
+* Note: When using the Cicero Address Verification API, you can also select Prevent Address Overwrite to prevent Cicero from overwriting existing addresses during the verification process.
+* Note: The Cicero API will verify the address and append the district information to the address record. It’s important to note the address record is associated with the household in Salesforce.
+* * Note: Need to confirm - it is unclear as to if the NPSP integration with Cicero Address Verification API only verifies U.S.-based addresses.
+
+Google Geocoding API:
+* The Google Geocoding Address Verification API requires you to enter an API Key. This should be available to you in your Google account's Developers Console. See this Chatter thread for more information.
+SmartyStreets API
+* The SmartyStreets Address Verification API requires you to enter both an Authentication ID and an Authentication Token. These should be available to you in the API Keys section of your SmartyStreets account. Visit the SmartyStreets website for more information.
+* Note: The NPSP integration with SmartySheets Address Verification API only verifies U.S.-based addresses.
+* Note: Click the Verify All Addresses button to mass verify addresses that already exist in your organization. Remember, Salesforce only verifies those addresses you enter after you've set up your address verification service. This option is available with the SmartyStreets API only.
+
+
+
+This is a helpful link for the team with more info on different types of address APIs - but probably not good for this document -- just general info https://www.smartystreets.com/articles/address-apis
+
+ 
+ 
+
+
+
+Comparison of the three NPSP Address verification products abilities -  (probably want to put this into a table of some sort):
+Can it do non-US address verification?
+Cicero API - ?
+Google Geocoding API - Yes. It can verify non-US Addresses.
+SmartySheets API - No.  US-based Addresses only.
+Can verify address but not overwrite existing address
+Cicero API - Yes. It allows this option
+Google Geocoding API - No.  It will always overwrite.
+SmartySheets API - ?
+Rejects Ambiguous Addresses:  
+CiceroAPI - Yes. It allows this option. Reject Ambiguous Addresses unselected for Salesforce to choose the first suggested address when there are multiple matches.
+Google Geocoding API - ?
+SmartySheets API - ?
+Does it allow bulk verification of existing data/Address entries?
+Cicero API - No.  It only begins verifying addresses and matching to districts once you turn on the integration going forward. 
+It does not automatically verify your existing addresses in Salesforce. However, Cicero’s District Match tool makes it easy to export and update all of your addresses at once.
+Google Geocoding API - ?
+SmartySheets API - Yes. It has an option that allows bulk verification of existing data/Address entries.
+
+
+ 
+
