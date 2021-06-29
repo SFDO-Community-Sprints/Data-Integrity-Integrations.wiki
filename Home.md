@@ -11,10 +11,10 @@ The pickle is how to effectively manage accurate, relevant and cohesive constitu
 * when you want to handle data externally such as renewal
 
 # High level Data flow 
-### ## Entries / Where from areas / where to
-Donations (JustGiving, 
-Events (Evenbrite
-Webforms (FormAssembly, FormTitan, web-form, pardot form/handler, 
+### Entries / Where from areas / where to
+* Donations (JustGiving, 
+* Events (Evenbrite
+* Webforms (FormAssembly, FormTitan, web-form, pardot form/handler, 
 
 ### Finding out Boundaries / Questions
 
