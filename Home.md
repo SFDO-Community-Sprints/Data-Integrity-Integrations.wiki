@@ -34,7 +34,7 @@ What to do, when you already have records in Salesforce that are either duplicat
 * [Address-Problem-Identification-and-Solutioning](https://github.com/SFDO-Community-Sprints/Data-Integrity-Integrations/wiki/Address-Problem-Identification-and-Solutioning)
 * Documentation related to Data integrity of [Address Data](https://github.com/SFDO-Community-Sprints/Data-Integrity-Integrations/wiki/Documentation:-Data-Integrity-Issues-related-to-Address-data)
 
-## [Data from SF to elsewhere]()
+## [Data from SF to elsewhere](https://github.com/SFDO-Community-Sprints/Data-Integrity-Integrations/wiki/Data-from-SF-to-elsewhere)
 When handling data lets say for renewals, how to ensure the revert info updates correctly in salesforce, options, considerations and best practices
 
 ## [Product Enhancements Ideas]()
