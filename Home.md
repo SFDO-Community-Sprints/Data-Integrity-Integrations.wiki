@@ -20,7 +20,7 @@ The pickle is how to effectively manage accurate, relevant and cohesive constitu
 
 _what to look for as new source > missing to fill_
 
-### Case Study of Inherited org
+### [Case Study of Inherited org](https://github.com/SFDO-Community-Sprints/Data-Integrity-Integrations/wiki/Case-Study:-of-Inherited-an-org)
 Case study of a non-profit data improvement project in an inherited org
 
 
