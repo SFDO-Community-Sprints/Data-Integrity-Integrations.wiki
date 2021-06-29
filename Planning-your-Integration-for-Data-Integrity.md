@@ -51,18 +51,18 @@ When data volume is large, some kind of automation might be handier. For example
 #### How to Completed Data Integration with Custom Rest API
 
 * A Connected App must be created for salesforce connection. 
-Enable OAuth Settings must be checked and chose some scope for connection. This is take a time before enabled to connected app.
 ![Connected App Setup](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ7JKQ-Cn-yIKqoodBIU0AHB-ksuX7dRM839Q&usqp=CAU)
 
-Rest API service created for required mapping
-This expected body like this:
-{
- “FirstName”:”sara”,
- “LastName”:”avcı”,
- “Email”:”sara.avci@inspark.com”,
- “Phone”:”+905525672187”,
-“externalIdField”:null
-}
+* Enable OAuth Settings must be checked and chose some scope for connection. This is take a time before enabled to connected app.
 
+* Rest API service created for required mapping
+* This expected body like this:
+`{`
+ `“FirstName”:”sara”,`
+ `“LastName”:”avcı”,`
+ `“Email”:”sara.avci@inspark.com”,`
+ `“Phone”:”+905525672187”,`
+`“externalIdField”:null`
+`}`
 
-This can be calling somewhere like postman.
+* This can be calling somewhere like postman.
