@@ -19,3 +19,4 @@ The pickle is how to effectively manage accurate, relevant and cohesive constitu
 ### Finding out Boundaries / Questions
 
 
+## [Planning-your-Integration-for-Data-Integrity](https://github.com/SFDO-Community-Sprints/Data-Integrity-Integrations/wiki/Planning-your-Integration-for-Data-Integrity)
