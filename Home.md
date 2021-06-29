@@ -28,14 +28,14 @@ Case study of a non-profit data improvement project in an inherited org
 Solutions for Integration, options, considerations and best practices
 
 
-## [Data already in SF] ()
+## [Data already in SF]()
 What to do, when you already have records in Salesforce that are either duplicates, or not completed, not updated etc
 
 * [Address-Problem-Identification-and-Solutioning](https://github.com/SFDO-Community-Sprints/Data-Integrity-Integrations/wiki/Address-Problem-Identification-and-Solutioning)
-Documentation related to Data integrity of [Address Data](https://github.com/SFDO-Community-Sprints/Data-Integrity-Integrations/wiki/Documentation:-Data-Integrity-Issues-related-to-Address-data)
+* Documentation related to Data integrity of [Address Data](https://github.com/SFDO-Community-Sprints/Data-Integrity-Integrations/wiki/Documentation:-Data-Integrity-Issues-related-to-Address-data)
 
 ## [Data from SF to elsewhere]()
 When handling data lets say for renewals, how to ensure the revert info updates correctly in salesforce, options, considerations and best practices
 
-## [Product Enhancements Ideas] ()
+## [Product Enhancements Ideas]()
 Many thoughts around how to improve the product/package itself, please add existing ideas with link and new ones created from these conversations
