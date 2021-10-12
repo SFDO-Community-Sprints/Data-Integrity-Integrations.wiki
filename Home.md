@@ -13,9 +13,9 @@ The pickle is how to effectively manage accurate, relevant and cohesive constitu
 
 # High level Data flow 
 ### Entries / Where from areas / where to
-* Donations (JustGiving, 
-* Events (Evenbrite
-* Webforms (FormAssembly, FormTitan, web-form, pardot form/handler, 
+* Donations (JustGiving, iATS, Classy, etc)
+* Events (Evenbrite, GiveSmart, etc.)
+* Webforms (FormAssembly, FormTitan, web-form, pardot form/handler, etc.)
 
 ### Finding out Boundaries / Questions
 
