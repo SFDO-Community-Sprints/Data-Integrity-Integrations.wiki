@@ -11,8 +11,10 @@ Classified into four categories:
 * Insecure data
 
 Prevention
-Run Health Check reports on a regular basis
-Run Optimizer report at least quarterlyFor each issue category, planned possible strategies around ‘prevention’ and ‘treatment’.
+
+* Run Health Check reports on a regular basis
+* Run Optimizer report at least quarterly
+* Consider adding validations and automations
 
 For each issue category, planned possible strategies around ‘prevention’ and ‘treatment’:
 
@@ -35,5 +37,5 @@ Automations
 Logic with flows that can cause problems			
 			
 Governor Limits 			
-Reviewing Release Updates/Optmizer report			
+Reviewing Release Updates/Optimizer report			
 NPSP Health Checks			
