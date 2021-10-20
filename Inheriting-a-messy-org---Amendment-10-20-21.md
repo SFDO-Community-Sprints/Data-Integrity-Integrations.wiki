@@ -1,8 +1,8 @@
 Started by establishing the nature and scale of data issues.
 
-Identifying the scope of the problem: Duplicates, Optimizer report, Data Health reports	
+##Identifying the scope of the problem: Duplicates, Optimizer report, Data Health reports	
 
-Classified into four categories:
+##Classified into four categories:
 
 * Duplicate data
 * Inactive data
