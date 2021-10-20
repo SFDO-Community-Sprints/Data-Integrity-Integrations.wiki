@@ -12,6 +12,11 @@ Classified into four categories:
 Identified important metrics and took baseline measures from which to track progress. E.g. identified the ‘key fields’ on accounts and contacts and measured how many records have all/none complete. 
 
 ### Prevention
+* Run Health Check reports on a regular basis
+* Run Optimizer report at least quarterly
+* Reviewing Release Updates	
+* Consider adding validations and automations
+
 For each issue category, planned possible strategies around ‘prevention’ and ‘treatment’.
 
 ## Examples of treatment:
