@@ -14,6 +14,7 @@ Prevention
 
 * Run Health Check reports on a regular basis
 * Run Optimizer report at least quarterly
+* Reviewing Release Updates	
 * Consider adding validations and automations
 
 For each issue category, planned possible strategies around ‘prevention’ and ‘treatment’:
@@ -32,10 +33,8 @@ Tools
 Solve the problem: Merge duplicates, scrub and update data, 	
 		
 Admin rights			
-Validations			
-Automations			
+	
 Logic with flows that can cause problems			
 			
-Governor Limits 			
-Reviewing Release Updates/Optimizer report			
-NPSP Health Checks			
+			
+Reviewing Release Updates		
