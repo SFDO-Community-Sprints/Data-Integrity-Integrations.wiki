@@ -32,8 +32,8 @@ For each issue category, planned possible strategies around ‘prevention’ and
 * Identify all data collection methods and ensure key fields are included
 * Resources needed: 1 day a week of Salesforce Admin, 3 days a week of data assistant. Time period: 6 months. Duplicate Check Premium.
 
-##Resources:
-###Tools
+## Resources:
+### Tools
 * Apsona dedupe 
 * No Duplicates
 * Data Loader
