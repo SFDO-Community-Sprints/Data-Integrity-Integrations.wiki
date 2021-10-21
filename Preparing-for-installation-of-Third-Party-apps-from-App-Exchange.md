@@ -1,4 +1,4 @@
-#Considerations before installing an app from the App Exchange
+## Considerations before installing an app from the App Exchange
 
 * Ensure integration between app and Salesforce is supported
 * Make sure app is Lightning comp
