@@ -42,6 +42,7 @@
 * Create backups of documents that need to be associated up imported records
 * Ensure third-party apps are Lightning compatible
 * Ensure that NPSP Setting are reviewed 
+* Track leads in legacy system and confirm that they are imported in Salesforce
 
 
 ### Notes:
