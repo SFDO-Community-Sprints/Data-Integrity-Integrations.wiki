@@ -10,7 +10,7 @@
 * Create or modify page layouts 
 * Create processes, flows and/or workflows 
 * Review Salesforce reports to ensure fields from app exist
-* Perform any customizations, as needed
+* Perform any customizations, as needed; e.g., when creating mass merge in SDOC for template creations
 			
 						
 							
