@@ -38,7 +38,9 @@
 * Collect enough data to enable reliable matching/duplicate identification
 * Create a backup of Salesforce before integration begins
 * Import data into sandbox in Salesforce for testing
-* Defining the object schema and relationships
+* Define the object schema and relationships
+* Create backups of documents that need to be associated up imported records
+* Ensure third-party apps are Lightning compatible
 
 
 ### Notes:
@@ -49,7 +51,7 @@ Maybe a retry mechanism for the failed actions (bulk daily batches?)
 When data volume is small, users can even do this evaluation manually through screen flows on the standard duplicate management component on the Lightning Pages of the screen.
 When data volume is large, some kind of automation might be handier. For example, daily jobs can be maintained to build relationships between duplicate records so that users can see the results on reports.
 * On-Record manual Merge with Duplicates or Check Duplicates actions might be designed. Screen flows or daily jobs may be built to read ‘duplicate control fields’ on a custom setting or metadata and search the system with that information.
-* Where possible, put external system identifiers on Salesforce records as an external key and upsert through this key field.
+* Highly recommended to put external system identifiers on Salesforce records as an external key and upsert through this key field.
 * Throwing Platform Events on exceptions and letting customers build their own processes to handle errors and actions.
 
 #### How to Completed Data Integration with Custom Rest API
