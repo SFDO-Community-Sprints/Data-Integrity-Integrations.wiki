@@ -36,6 +36,10 @@
 * Where possible avoid using personal data as unique identifiers in favor of system generated IDs. For example, an email address is commonly used as an identifier but a person can have more than one email or more than one person can have access to a family email address. By using a system generated ID to represent a human it means they can change their email address without there interaction history being decoupled.
 * If possible, validate responses to key fields, e.g. ask for email to be entered twice, use validation on post codes, use picklists for city/country
 * Collect enough data to enable reliable matching/duplicate identification
+* Create a backup of Salesforce before integration begins
+* Import data into sandbox in Salesforce for testing
+* Defining the object schema and relationships
+
 
 ### Notes:
 * We don’t want to lose data. So the duplicate rules (if any) might let people create duplicate records and Alert / Report this behaviour.
