@@ -41,6 +41,7 @@
 * Define the object schema and relationships
 * Create backups of documents that need to be associated up imported records
 * Ensure third-party apps are Lightning compatible
+* Ensure that NPSP Setting are reviewed 
 
 
 ### Notes:
