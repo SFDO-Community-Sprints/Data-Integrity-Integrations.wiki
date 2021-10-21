@@ -16,7 +16,7 @@ Identified important metrics and took baseline measures from which to track prog
 * Run Optimizer report at least quarterly
 * Reviewing Release Updates	
 * Consider adding validations and automations
-* Develop and implement a Data Hygiene Plan
+* Implement a Data Hygiene Plan
 
 For each issue category, planned possible strategies around ‘prevention’ and ‘treatment’.
 
