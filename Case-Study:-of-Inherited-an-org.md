@@ -1,7 +1,7 @@
 # Case study of a non-profit data improvement project in an inherited org
 
 ### Started by establishing the nature and scale of data issues. 
-Classified into four categories:
+Classified into five categories:
 * Duplicate data
 * Inactive data 
 * Inaccurate data
