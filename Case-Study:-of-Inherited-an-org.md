@@ -33,10 +33,10 @@ For each issue category, planned possible strategies around ‘prevention’ and
 * Identify all data collection methods and ensure key fields are included
 * Resources needed: 1 day a week of Salesforce Admin, 3 days a week of data assistant. Time period: 6 months. Duplicate Check Premium.
 
-##Issues specific to data security:
+## Issues specific to data security:
 * MFA implementation guides to improve org security
 * Optimizer Report - covers improvement steps directly related to data security
-* All upgrades or releases related to guest user access
+* All upgrades or releases related to guest user access, including adding sharing settings for objects where guest users have access
 * Constant attention to release updates
 
 ## Resources:
@@ -44,5 +44,10 @@ For each issue category, planned possible strategies around ‘prevention’ and
 * Apsona dedupe 
 * No Duplicates
 * Data Loader
+* Excel Connector to mass update fields	
+* Data Connector for Salesforce (same as Excel Connector except published by Google Cloud)
 * Salesforce Insights
-* Salesforce Import Wizard	
+* Salesforce Import Wizard
+* Field Trip or similar app for data hygiene/quality (determines what % of time it is populated)
+* Elements.cloud determines how a field is being used - how used in a business sense or business process mapping
+
