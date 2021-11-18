@@ -12,11 +12,12 @@ Classified into five categories:
 Identified important metrics and took baseline measures from which to track progress. E.g. identified the ‘key fields’ on accounts and contacts and measured how many records have all/none complete. 
 
 ### Prevention
-* Run Health Check reports on a regular basis
+* Run Health Check reports on a regular basis: Optimizer, data health reports in NPSP, Portal Health Check (type ‘health’ in Setup), etc. 
 * Run Optimizer report at least quarterly
 * Reviewing Release Updates	
 * Consider adding validations and automations
 * Implement a Data Hygiene Plan
+* Create and maintain current documentation of standard operating procedures
 
 For each issue category, planned possible strategies around ‘prevention’ and ‘treatment’.
 
@@ -25,6 +26,7 @@ For each issue category, planned possible strategies around ‘prevention’ and
 * Delete Anonymous Households
 * Where contacts have a salutation as a first name, move this to correct field
 * Identified priority groups of records (e.g. councils) to manually enrich data from desktop research
+* Convert to Lightning, if not already on Lightning; use Lightning Usage App and Lightning Transition Report (check your Lightning Experience readiness)
 
 ## Examples of of data maintenance plan designed for prevention:
 * Set up duplicate monitoring to better understand causes of duplicates and for ongoing management
@@ -50,4 +52,7 @@ For each issue category, planned possible strategies around ‘prevention’ and
 * Salesforce Import Wizard
 * Field Trip or similar app for data hygiene/quality (determines what % of time it is populated)
 * Elements.cloud determines how a field is being used - how used in a business sense or business process mapping
+
+### Videos
+*  Who Sees What in Salesforce - YouTube playlist https://youtube.com/playlist?list=PLnobS_RgN7JbdH3SW3rvWu-8lE7WBeHxO				
 
